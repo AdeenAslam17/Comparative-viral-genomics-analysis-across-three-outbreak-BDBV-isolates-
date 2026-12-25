@@ -1,0 +1,4 @@
+outbreak_year,sampled_genomes,distinct_SNPs,coding_SNPs,missense_variant,missense_variant+stop_gained,missense_variant+synonymous_variant,outside_CDS,stop_retained_variant,synonymous_variant
+2007,9,8,1,1,0,0,7,0,0
+2012,14,261,169,47,1,6,92,1,114
+2026,5,238,134,40,1,4,104,2,87
