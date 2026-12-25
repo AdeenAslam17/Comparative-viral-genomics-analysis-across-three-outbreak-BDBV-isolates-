@@ -1,0 +1,5 @@
+grouping,genomes,bootstrap_support_percent
+2007 outbreak,9,98
+2012 outbreak,14,99
+2026 outbreak,5,100
+Branch joining 2012 and 2026,19,55
