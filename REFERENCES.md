@@ -2,17 +2,19 @@
 
 ## Course report
 
-Adeen Aslam and Navdeep Sidhu (2026). *Genomic variation in Bundibugyo virus isolates from the 2007, 2012 and 2026 outbreaks*. BIOL 469, University of Waterloo. Unpublished course report.
+Aslam, A., and Sidhu, N. (2026). *Genomic variation in Bundibugyo virus isolates from the 2007, 2012 and 2026 outbreaks*. BIOL 469 Genomics, University of Waterloo. Unpublished course report.
 
-The [project brief](project-brief.pdf), [support chart](results/branch-support.png) and [summary table](results/branch-support.csv) use the four groupings in Table 1 on page 4. The values in the last row refer to a branch connecting two of the groups already listed. The study included 28 genomes in total.
+The [one-page brief](project-brief.pdf) summarizes the report. The [figure guide](figures/) uses the report's numbering so readers can match each section to the original research question.
 
-## Original figures
+| Section | Source in the report | Portfolio material |
+| --- | --- | --- |
+| [1 · Phylogeny](figures/01-phylogeny/) | Figure 1 and Table 1, p. 4 | Original tree, support values and a separate summary chart |
+| [2 · SNP counts](figures/02-snps/) | Table 2, p. 5 | New mean-and-range chart and R code in place of the original site map |
+| [3 · Regional variation](figures/03-regions/) | Figure 3, p. 6 | Original chart and PDF, display values and adapted R plotting code |
+| [4 · Coding effects](figures/04-coding-effects/) | Figure 4 and Table 3, p. 7 | Both original outbreak panels and the SnpEff summary |
+| [5 · Pairwise divergence](figures/05-divergence/) | Figure 5 and Table 4, p. 8 | Original chart, display values, comparison summary and adapted R plotting code |
 
-The figures retain their numbering from the course report.
-
-- [Figure 1](results/outbreak-tree.png), page 4. Phylogenetic tree and bootstrap support.
-- [Figure 3](results/regional-comparison.png), page 6. Differences across genomic regions.
-- [Figure 5](results/mean-divergence.png), page 8. Mean divergence by gene.
+The Figure 3 and 5 scripts retain the ggplot2 designs from the course project. The public versions read precomputed display values rounded to three decimal places. They omit upstream analytical steps. The Figure 2 chart and its plotting script were created for this portfolio.
 
 ## Selected references from the report
 

@@ -1,29 +1,47 @@
-# Comparative genomics across three outbreaks
+# Comparative genomics of Bundibugyo virus across three outbreaks
 
-**Adeen Aslam and Navdeep Sidhu** · BIOL 469 · University of Waterloo
+**Adeen Aslam and Navdeep Sidhu** · BIOL 469 Genomics · University of Waterloo
 
-We compared 28 Bundibugyo virus (BDBV) genomes from the 2007, 2012 and 2026 outbreaks. We wanted to know whether the genomes clustered by outbreak year and how confidently we could resolve the relationships among those groups.
+How distinct were the Bundibugyo virus (BDBV) isolates from the 2007, 2012 and 2026 outbreaks, and how evenly did genetic differences occur across the genome?
 
-[Read the one-page brief](project-brief.pdf) · [View the results table](results/branch-support.csv) · [Sources and credits](REFERENCES.md)
+We compared **28 genomes** from three outbreaks. The isolates clustered by outbreak year, and the amount of variation differed across genomic regions. In both comparisons with 2026, the pooled untranslated regions of messenger RNA showed about **1.7 times** as many differences per 1,000 comparable bases as the genome overall.
 
-## What the tree showed
+[One-page research brief](project-brief.pdf) · [Figures and R code](figures/) · [Sources and credits](REFERENCES.md)
 
-**The genomes clustered strongly by outbreak year.** Each of the three groups had at least 98% bootstrap support. The branch joining the 2012 and 2026 groups had only 55% support, leaving the order in which the three groups diverged uncertain.
+## Three primary analyses
 
-![Bootstrap support was 98% for 2007, 99% for 2012, 100% for 2026 and 55% for the branch joining 2012 and 2026.](results/branch-support.png)
+### 1. Phylogenetic clades
 
-## Figures from the report
+The 9 genomes from 2007, 14 from 2012 and 5 from 2026 formed three distinct groups. The tree placed the 2012 and 2026 groups closest together, although their branching order remains uncertain.
 
-| Figure | What to look for |
-| --- | --- |
-| [1 · Outbreak tree](results/outbreak-tree.png) | Colours distinguish the three outbreak years. The percentages show support for each grouping. Branch lengths are schematic. |
-| [3 · Regional comparison](results/regional-comparison.png) | Dashed lines show the genome-wide averages. The whiskers show the range across the five 2026 samples. |
-| [5 · Mean divergence](results/mean-divergence.png) | Each line connects the nucleotide and amino acid estimates for the same gene. |
+[Figure 1 · Tree and supporting table](figures/01-phylogeny/)
 
-## Limits of the comparison
+### 2. Single nucleotide polymorphisms
 
-Half of the genomes came from 2012, while only five came from 2026. Those five formed a distinct group, but they may represent only part of the diversity present during that outbreak. The tree alone cannot establish how the outbreaks began.
+Relative to the 2007 reference, the 2012 genomes averaged **240 SNPs per genome** and the 2026 genomes averaged **220**. The other eight 2007 genomes averaged 1.1. These counts describe differences from one reference and cannot establish a mutation rate.
 
-## My contribution
+[Figure 2 · Outbreak summary from Table 2](figures/02-snps/) · [R plot](figures/02-snps/plot.R) · [Counts](figures/02-snps/snp-counts.csv)
 
-**Adeen Aslam** · I used R and Python to compare genomic variation and visualize the results. I assessed support for the outbreak groupings and co-authored the course report with Navdeep Sidhu.
+### 3. Regional variation
+
+We compared regions of different lengths using differences per 1,000 comparable bases. The genome-wide averages were similar across the two comparisons, but those averages concealed substantial regional variation.
+
+![Regional comparisons with dashed lines marking the two whole-genome averages. Both sets of pooled mRNA untranslated regions exceed their respective averages.](results/regional-comparison.png)
+
+[Figure 3 · Regional comparison](figures/03-regions/) · [R plot](figures/03-regions/plot.R) · [Chart data](figures/03-regions/chart-values.csv) · [PDF](figures/03-regions/regional-comparison.pdf)
+
+## Two supporting analyses
+
+| Question | Finding | Materials |
+| --- | --- | --- |
+| Which coding changes were predicted to alter an amino acid? | SnpEff classified more distinct coding SNPs as synonymous only than missense only in both 2012 and 2026. | [Figure 4 · Both charts](figures/04-coding-effects/) · [Summary](figures/04-coding-effects/SnpEff_summary_by_outbreak.csv) |
+| Did nucleotide and amino acid divergence follow the same pattern? | The 2026 comparison with 2012 had slightly higher coding nucleotide divergence and slightly lower amino acid divergence than the comparison with 2007. | [Figure 5 · Pairwise comparisons](figures/05-divergence/) · [R plot](figures/05-divergence/plot.R) · [Summary](figures/05-divergence/comparison-summary.csv) |
+
+## Interpretation and scope
+
+Only five genomes represented 2026, and the same five appear in both historical comparisons. Regions with fewer comparable bases are more sensitive to individual differences. These observations describe the sampled isolates. The predicted coding effects do not establish changes in protein function.
+
+**My contribution · Adeen Aslam**  
+I used R and Python to compare and visualize genomic variation, evaluated the phylogenetic groupings and co-authored the report with Navdeep Sidhu.
+
+The R scripts draw charts from the accompanying summary tables. The [figure guide](figures/) distinguishes the original report figures from the new summary chart and explains how to run the plotting examples.
