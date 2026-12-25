@@ -2,9 +2,24 @@
 
 The outer rings show synonymous-only SNPs and the inner rings show missense-only SNPs. Each colour scale belongs to its own ring and year. Use the printed counts to compare panels.
 
-| 2012 | 2026 |
-| :---: | :---: |
-| [![2012 coding-effect counts](coding-effects-2012.png)](coding-effects-2012.png) | [![2026 coding-effect counts](coding-effects-2026.png)](coding-effects-2026.png) |
+<table>
+  <tr>
+    <th width="50%">2012</th>
+    <th width="50%">2026</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="coding-effects-2012.png">
+        <img src="coding-effects-2012.png" width="400">
+      </a>
+    </td>
+    <td align="center">
+      <a href="coding-effects-2026.png">
+        <img src="coding-effects-2026.png" width="400">
+      </a>
+    </td>
+  </tr>
+</table>
 
 | Year | Distinct coding SNPs | Synonymous only | Missense only | Other coding |
 | --- | ---: | ---: | ---: | ---: |
