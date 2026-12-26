@@ -2,6 +2,12 @@
 
 Each folder explains one figure from the report and links its supporting material. The original chart exports for Figures 1, 3 and 5 remain in [results](../results/) so earlier links keep working.
 
+## Research poster
+
+[BDBV comparative analysis - BIOL 469](BDBV%20comparative%20analysis%20-%20BIOL%20469.pdf) (PDF)
+
+## Figures
+
 | Figure | Subject | Files |
 | --- | --- | --- |
 | [1](01-phylogeny/) | Phylogenetic clades | Tree and branch support |
